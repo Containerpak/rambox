@@ -4,7 +4,7 @@
   "name": "Rambox",
   "description": "Workspace simplifier: keep your messaging and work apps in one window.",
   "version": "2.7.1",
-  "image": "ghcr.io/containerpak/rambox@sha256:3406321ea9503daabb9e04cacef21e0e9c4d1ea2a4a2450fd5c4fe05875a7d00",
+  "image": "ghcr.io/containerpak/rambox@sha256:210f8e483afa171d95903eceab6353dee802c6bbbea3dc77320420b110505e3e",
   "runtime_sources": [
     {
       "name": "Rambox-2.7.1-linux-x64.deb",
